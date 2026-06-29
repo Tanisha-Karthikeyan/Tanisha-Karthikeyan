@@ -1,8 +1,10 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tanisha%20Karthikeyan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20and%20ML%20Undergrad%20%7C%20Building%20with%20Java%2C%20Python%20and%20Machine%20Learning&descAlignY=62&descSize=16" width="100%"/>
 
 [LinkedIn](https://www.linkedin.com/in/tanisha-karthikeyan-19366b356/) · [Email](mailto:tanisha5karthik@gmail.com) · [GitHub](https://github.com/Tanisha-Karthikeyan)
+
 
 </div>
 
@@ -13,6 +15,20 @@
 </div>
 
 <br/>
+
+<br/>
+
+## 👨‍💻 About Me
+
+- 🎓 B.E. in Artificial Intelligence & Machine Learning at New Horizon College of Engineering, Bengaluru
+- 💻 Interested in Software Engineering, Machine Learning, and Data Analytics
+- 🌱 Currently learning Data Structures & Algorithms, Generative AI, and ML Systems
+- 🚀 Seeking Software Engineering and Machine Learning Internship opportunities
+- 📫 Reach me at: **[tanisha5karthik@gmail.com](mailto:tanisha5karthik@gmail.com)**
+
+<br/>
+
+
 
 ## 🛠️ Tech Stack
 
@@ -112,10 +128,12 @@
 
 | Project | Stack | Highlights |
 |---|---|---|
-| **[AI Network Dead Zone Mapper](https://github.com/Tanisha-Karthikeyan)** | Python · Streamlit · Scikit-Learn · Pandas · Matplotlib | RSSI-based Wi-Fi monitoring across multiple indoor grid locations · Decision Tree Classifier sorting signal quality into 3 zones · Real-time heatmap dashboard |
-| **[Smart Code Complexity Analyzer](https://github.com/Tanisha-Karthikeyan)** | Java · Java Swing · OOP · File Handling | Static analysis engine detecting classes, methods, loops & recursion · Cyclomatic Complexity scoring across 6 classes (O(1) → O(n³)) · Dark-themed UI with report export |
+| **[AI Network Dead Zone Mapper](https://github.com/Tanisha-Karthikeyan/Dead_Zone_Mapper)** | Python · Streamlit · Scikit-Learn · Pandas · Matplotlib | RSSI-based Wi-Fi monitoring across multiple indoor locations · Decision Tree Classifier for signal quality prediction · Real-time heatmap dashboard for dead zone detection |
+| **[Smart Code Complexity Analyzer](https://github.com/Tanisha-Karthikeyan/code-complexity-analyzer)** | Java · Java Swing · OOP · File Handling | Static analysis engine detecting classes, methods, loops, and recursion · Cyclomatic Complexity scoring across multiple complexity classes · Dark-themed UI with report export |
 
 </div>
+
+
 
 ## 🏅 Achievements
 
