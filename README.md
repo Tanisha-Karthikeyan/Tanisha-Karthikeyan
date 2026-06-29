@@ -81,7 +81,7 @@
 ## 💼 Work Experience
 
 <details>
-<summary><b>🤝 Team Member — AI Network Dead Zone Mapper (Collaborative Project) | 2026</b></summary>
+<summary><b>🤝 Team Leader — AI Network Dead Zone Mapper (Collaborative Project) | 2026</b></summary>
 <br/>
 
 > `Python` `Streamlit` `Scikit-Learn` `Pandas` `Matplotlib` `Git`
