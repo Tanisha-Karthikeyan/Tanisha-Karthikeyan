@@ -72,8 +72,8 @@
 
 <div align="center">
 
-<a href="https://leetcode.com/u/1e4ZfaosCo/">
-  <img src="https://leetcard.jacoblin.cool/1e4ZfaosCo?theme=dark&font=baloo&ext=heatmap"/>
+<a href="https://leetcode.com/u/TanishaKarthikeyan/">
+  <img src="https://leetcard.jacoblin.cool/TanishaKarthikeyan?theme=dark&font=baloo&ext=heatmap"/>
 </a>
 
 </div>
@@ -81,7 +81,7 @@
 ## 💼 Work Experience
 
 <details>
-<summary><b>🤝 Team Leader — AI Network Dead Zone Mapper (Collaborative Project) | 2026</b></summary>
+<summary><b>🤝 Team Member — AI Network Dead Zone Mapper (Collaborative Project) | 2026</b></summary>
 <br/>
 
 > `Python` `Streamlit` `Scikit-Learn` `Pandas` `Matplotlib` `Git`
