@@ -1,64 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tanisha%20Karthikeyan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20ML%20Undergrad%20%7C%20Building%20with%20Java%2C%20Python%20%26%20Machine%20Learning&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tanisha%20Karthikeyan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20and%20ML%20Undergrad%20%7C%20Building%20with%20Java%2C%20Python%20and%20Machine%20Learning&descAlignY=62&descSize=16" width="100%"/>
 
-<a href="https://www.linkedin.com/in/tanisha-karthikeyan-19366b356/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:tanisha5karthik@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Tanisha-Karthikeyan">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=Tanisha-Karthikeyan&style=flat-square&color=70a5fd" alt="profile views"/>
+[LinkedIn](https://www.linkedin.com/in/tanisha-karthikeyan-19366b356/) · [Email](mailto:tanisha5karthik@gmail.com) · [GitHub](https://github.com/Tanisha-Karthikeyan)
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=AI+%26+ML+Undergrad+%40+New+Horizon+College+of+Engineering;Building+with+Java%2C+Python+%26+Machine+Learning;Decision+Trees+%7C+Predictive+Analytics+%7C+Data+Viz;Open+to+SWE+%26+ML+Internship+Opportunities)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=900&height=60&lines=AI+and+ML+Undergrad+%40+New+Horizon+College;Building+with+Java%2C+Python+and+Machine+Learning;Decision+Trees+%7C+Predictive+Analytics;Open+to+SWE+and+ML+Internship+Opportunities" alt="Typing SVG"/>
 
 </div>
 
 <br/>
-
-## 🧑‍💻 About Me
-
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```python
-class Tanisha:
-    def __init__(self):
-        self.name = "Tanisha Karthikeyan"
-        self.location = "Bengaluru, Karnataka, India"
-        self.degree = "B.E. Artificial Intelligence & Machine Learning"
-        self.college = "New Horizon College of Engineering"
-        self.cgpa = "9.45 / 10"
-
-        self.stack = [
-            "Java", "Python", "C++", "SQL",
-            "Scikit-Learn", "Pandas", "NumPy",
-            "Streamlit", "Java Swing"
-        ]
-
-        self.currently_learning = [
-            "Generative AI", "Advanced ML Systems",
-            "Cloud-native ML Deployment"
-        ]
-
-        self.fun_fact = "I once debugged a recursion bug " \
-                         "by tracing it on a heuristic complexity scorer I built myself."
-
-    def motto(self) -> str:
-        return "Build it, measure it, improve it — then ship it."
-
-
-me = Tanisha()
-print(me.motto())
-```
-
-<br clear="right"/>
 
 ## 🛠️ Tech Stack
 
@@ -114,18 +68,10 @@ print(me.motto())
 
 </div>
 
-## 🏆 Trophy Wall
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Tanisha-Karthikeyan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
-
-</div>
-
 ## 💼 Work Experience
 
 <details>
-<summary><b>🤝 Team Member — AI Network Dead Zone Mapper (Collaborative Project) | 2026</b></summary>
+<summary><b>🤝 Team Leader — AI Network Dead Zone Mapper (Collaborative Project) | 2026</b></summary>
 <br/>
 
 > `Python` `Streamlit` `Scikit-Learn` `Pandas` `Matplotlib` `Git`
